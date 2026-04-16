@@ -1,0 +1,4 @@
+http://user:password@1.2.3.4:8080
+http://user:password@5.6.7.8:8080
+socks5://user:password@9.10.11.12:1080
+# Добавьте свои прокси ниже, каждый с новой строки
